@@ -278,10 +278,168 @@
           </article>
         </div>
 
-        <div class="mt-6 bg-surface rounded-[12px] px-6 py-4 border border-surface-border flex items-center justify-between hover:border-gold transition-colors duration-200 cursor-pointer">
-          <span class="text-sm font-medium text-ink">Spesifikasi teknis bangunan</span>
-          <span class="text-gold-ink text-base" aria-hidden="true">&rarr;</span>
-        </div>
+      <!-- Accordion Spesifikasi Teknis Bangunan -->
+        <details class="group mt-6 bg-surface rounded-[12px] border border-surface-border open:border-gold transition-colors duration-200 overflow-hidden">
+          <summary class="px-6 py-4 flex items-center justify-between cursor-pointer list-none hover:bg-surface-subtle/60 transition-colors duration-200 select-none">
+            <span class="inline-flex items-center gap-3 text-sm font-medium text-ink">
+              <svg class="w-4 h-4 text-gold-ink shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+              </svg>
+              Spesifikasi teknis bangunan
+            </span>
+            <svg class="w-4 h-4 text-gold-ink shrink-0 transition-transform duration-200 group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+            </svg>
+          </summary>
+
+          <div class="px-6 pb-6 pt-5 border-t border-surface-border bg-surface">
+            <p class="text-sm font-medium text-ink mb-5">Spesifikasi Bangunan Rukost Studia Living Jatinangor</p>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-6 text-sm">
+              <!-- Jumlah Kamar -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4M3 14h18M5 10v8M19 10v8" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Jumlah kamar</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Kamar tidur: 8 kamar<br />Kamar mandi dalam: 8 kamar</p>
+                </div>
+              </div>
+
+              <!-- Struktur -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Struktur</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Pondasi: Foot plat</p>
+                </div>
+              </div>
+
+              <!-- Dinding -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Dinding</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Dinding: Bata merah</p>
+                </div>
+              </div>
+
+              <!-- Lantai -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M3 14h18m-9-4v8m-7 0h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2Z" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Lantai</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Ruangan: Granit 60×60 cm<br />Kamar mandi: Keramik 60×60 cm</p>
+                </div>
+              </div>
+
+              <!-- Atap -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Atap</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Kerangka: Baja ringan galvalume<br />Penutup: Genteng flat beton</p>
+                </div>
+              </div>
+
+              <!-- Kusen Jendela & Pintu -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h5.25c.621 0 1.125.504 1.125 1.125V21M3 21h18M4.5 3h15v18h-15V3Z" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Kusen jendela &amp; pintu</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Kusen jendela: Aluminium<br />Kusen pintu: Aluminium &amp; panel double teakwood</p>
+                </div>
+              </div>
+
+              <!-- Daun Jendela -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.5h16.5v15H3.75v-15Zm8.25 0v15m-8.25-7.5h16.5" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Daun jendela</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Aluminium + kaca bening</p>
+                </div>
+              </div>
+
+              <!-- Plafond -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6.429 9.75 2.25 12l4.179 2.25m0-4.5 5.571 3 5.571-3m-11.142 0L2.25 7.5 12 2.25l9.75 5.25-4.179 2.25m0 0L21.75 12l-4.179 2.25m0 0 4.179 2.25L12 21.75 2.25 16.5l4.179-2.25m11.142 0-5.571 3-5.571-3" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Plafond</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Gypsum</p>
+                </div>
+              </div>
+
+              <!-- Toilet & Sanitari -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a6 6 0 0 0 6-6c0-4-6-10.5-6-10.5S6 11 6 15a6 6 0 0 0 6 6Z" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Toilet &amp; sanitari</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Toilet: Kloset duduk Onda setara<br />Kran shower: Onda setara</p>
+                </div>
+              </div>
+
+              <!-- Listrik -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Listrik</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed tabular-nums">Listrik utama: 1.300 Watt<br />Listrik per kamar: 1.300 Watt</p>
+                </div>
+              </div>
+
+              <!-- Saluran -->
+              <div class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-3-3m3 3 3-3M4.5 17.25v1.5A2.25 2.25 0 0 0 6.75 21h10.5a2.25 2.25 0 0 0 2.25-2.25v-1.5" />
+                </svg>
+                <div>
+                  <h4 class="font-medium text-ink">Saluran</h4>
+                  <p class="text-ink-muted mt-1 leading-relaxed">Sumur bor</p>
+                </div>
+              </div>
+
+              <!-- Furniture -->
+              <div class="sm:col-span-2 lg:col-span-3 pt-5 border-t border-surface-border flex items-start gap-3">
+                <svg class="w-4 h-4 text-gold-ink mt-0.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+                <div class="w-full">
+                  <h4 class="font-medium text-ink mb-3">Furniture</h4>
+                  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-ink-muted">
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Dipan dan kasur</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Meja dan kursi belajar</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Lemari pakaian</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>AC ½ PK</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Water heater</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Smart TV</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Dapur bersama</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Kitchen set</span>
+                    <span class="flex items-center gap-2"><span class="w-1 h-1 rounded-full bg-gold shrink-0"></span>Kursi dan meja komunal</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
       </div>
     </section>
 
