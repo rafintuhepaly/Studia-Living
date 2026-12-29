@@ -8,7 +8,7 @@
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -23,17 +23,17 @@
             gold: {
               DEFAULT: '#CAAB75',
               hover: '#B59660',
-              soft: '#F7F3EA',
+              ink: '#8C6D3A',
             },
             ink: {
               DEFAULT: '#232323',
-              muted: '#5C5C5C',
-              light: '#8A8A8A',
+              muted: '#595959',
+              light: '#767676',
             },
             surface: {
               DEFAULT: '#FFFFFF',
-              subtle: '#F7F7F7',
-              border: '#E6E6E6',
+              subtle: '#F6F6F5',
+              border: 'rgba(35, 35, 35, 0.08)',
             }
           }
         }
@@ -46,13 +46,10 @@
       --color-gold: #CAAB75;
       --color-gold-hover: #B59660;
       --color-text: #232323;
-      --color-text-muted: #5C5C5C;
+      --color-text-muted: #595959;
       --color-bg: #FFFFFF;
-      --color-bg-subtle: #F7F7F7;
-      --color-border: #E6E6E6;
-      --radius-md: 8px;
-      --radius-lg: 12px;
-      --space-unit: 8px;
+      --color-bg-subtle: #F6F6F5;
+      --color-border: rgba(35, 35, 35, 0.08);
     }
 
     body {
@@ -71,14 +68,14 @@
 <body class="bg-surface text-ink overflow-x-hidden">
 
   <!-- ================= NAVBAR ================= -->
-  <header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-md border-b border-surface-border">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+  <header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-sm border-b border-surface-border">
+    <div class="max-w-7xl mx-auto px-6 h-16 md:h-20 flex items-center justify-between gap-6">
       <!-- Logo -->
-      <a href="#" class="flex items-center shrink-0" aria-label="Beranda Studia Living">
+      <a href="#" class="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-[4px]" aria-label="Beranda Studia Living">
         <img
           src="Logo Studia Living.png"
           alt="Logo Studia Living"
-          class="h-10 w-auto object-contain"
+          class="h-9 md:h-10 w-auto object-contain"
         />
       </a>
 
@@ -92,21 +89,21 @@
       </nav>
 
       <!-- Desktop CTA & Mobile Toggle -->
-      <div class="flex items-center gap-4">
+      <div class="flex items-center gap-3">
         <a
           href="#unit"
-          class="hidden sm:inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-white text-sm font-semibold px-6 py-3 rounded-[8px] transition-colors duration-200 whitespace-nowrap"
+          class="hidden sm:inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-ink text-sm font-medium px-5 py-2.5 rounded-[8px] transition-colors duration-200 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-ink"
         >
-          Cek Unit Tersedia
+          Cek unit tersedia
         </a>
         <button
           id="mobile-menu-btn"
           type="button"
-          class="md:hidden inline-flex items-center justify-center p-2 rounded-[8px] border border-surface-border text-ink hover:bg-surface-subtle transition-colors"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-[8px] border border-surface-border text-ink hover:bg-surface-subtle transition-colors duration-200"
           aria-label="Buka menu navigasi"
           aria-expanded="false"
         >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
@@ -116,16 +113,16 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden md:hidden border-t border-surface-border bg-surface">
       <nav class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-1 text-sm font-medium text-ink-muted" aria-label="Navigasi Mobile">
-        <a href="#konsep" class="mobile-link py-3 border-b border-surface-border/60 hover:text-ink">Konsep</a>
-        <a href="#fasilitas" class="mobile-link py-3 border-b border-surface-border/60 hover:text-ink">Fasilitas</a>
-        <a href="#denah" class="mobile-link py-3 border-b border-surface-border/60 hover:text-ink">Denah</a>
-        <a href="#lokasi" class="mobile-link py-3 border-b border-surface-border/60 hover:text-ink">Lokasi</a>
-        <a href="#investasi" class="mobile-link py-3 border-b border-surface-border/60 hover:text-ink">Investasi</a>
+        <a href="#konsep" class="mobile-link py-3 border-b border-surface-border hover:text-ink">Konsep</a>
+        <a href="#fasilitas" class="mobile-link py-3 border-b border-surface-border hover:text-ink">Fasilitas</a>
+        <a href="#denah" class="mobile-link py-3 border-b border-surface-border hover:text-ink">Denah</a>
+        <a href="#lokasi" class="mobile-link py-3 border-b border-surface-border hover:text-ink">Lokasi</a>
+        <a href="#investasi" class="mobile-link py-3 border-b border-surface-border hover:text-ink">Investasi</a>
         <a
           href="#unit"
-          class="mobile-link mt-4 inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-white font-semibold px-6 py-3 rounded-[8px] transition-colors"
+          class="mobile-link mt-3 inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-ink font-medium px-5 py-3 rounded-[8px] transition-colors duration-200"
         >
-          Cek Unit Tersedia
+          Cek unit tersedia
         </a>
       </nav>
     </div>
@@ -133,38 +130,39 @@
 
   <main>
     <!-- ================= HERO SECTION ================= -->
-    <section class="pt-12 pb-4 lg:pt-16 lg:pb-6 bg-surface">
+    <section class="pt-10 pb-4 lg:pt-16 lg:pb-6 bg-surface">
       <div class="max-w-7xl mx-auto px-6">
-        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           <!-- Left Text -->
-          <div class="lg:col-span-6 space-y-6">
-            <p class="text-xs font-semibold tracking-[0.16em] uppercase text-ink-light">
-              Kawasan Pendidikan &bull; Jatinangor
+          <div class="lg:col-span-6 space-y-5">
+            <p class="inline-flex items-center gap-2 text-sm font-medium text-ink-light">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold" aria-hidden="true"></span>
+              Kawasan pendidikan &bull; Jatinangor
             </p>
-            <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-bold leading-[1.12] tracking-[-0.02em] text-ink">
-              Investasi properti, di jantung kawasan <span class="text-gold">pendidikan.</span>
+            <h1 class="text-4xl sm:text-5xl lg:text-[52px] font-medium leading-[1.12] tracking-[-0.025em] text-ink">
+              Investasi properti di jantung kawasan <span class="text-gold-ink">pendidikan</span>
             </h1>
             <p class="text-base text-ink-muted leading-relaxed max-w-lg">
-              Hunian eksklusif dan kost mahasiswa premium di Jatinangor. Dirancang khusus untuk kenyamanan tinggal dan imbal hasil investasi jangka panjang.
+              Hunian eksklusif dan kost mahasiswa premium di Jatinangor. Dirancang untuk kenyamanan tinggal dan imbal hasil investasi jangka panjang.
             </p>
 
-            <div class="pt-2">
-              <p class="text-xs font-semibold uppercase tracking-[0.12em] text-ink-light">Harga mulai dari</p>
-              <p class="text-3xl font-bold text-ink mt-1 tabular-nums">Rp2,9 Miliar</p>
+            <div class="pt-1">
+              <p class="text-xs font-medium text-ink-light">Harga mulai dari</p>
+              <p class="text-3xl font-semibold text-ink mt-1 tabular-nums tracking-[-0.02em]">Rp2,9 Miliar</p>
             </div>
 
-            <div class="flex flex-wrap items-center gap-6 pt-2">
+            <div class="flex flex-wrap items-center gap-5 pt-2">
               <a
                 href="#unit"
-                class="inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-white text-sm font-semibold px-8 py-4 rounded-[8px] transition-colors duration-200"
+                class="inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-ink text-sm font-medium px-7 py-3.5 rounded-[8px] transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-ink"
               >
-                Lihat Katalog Unit
+                Lihat katalog unit
               </a>
               <a
                 href="#lokasi"
-                class="text-sm font-semibold text-ink underline underline-offset-4 decoration-surface-border hover:decoration-gold hover:text-gold transition-colors duration-200"
+                class="text-sm font-medium text-ink underline underline-offset-4 decoration-surface-border hover:decoration-gold hover:text-gold-ink transition-colors duration-200"
               >
-                Lihat Lokasi &amp; Akses
+                Lihat lokasi &amp; akses
               </a>
             </div>
           </div>
@@ -182,23 +180,23 @@
         </div>
 
         <!-- Quick Stats Bar -->
-        <div class="mt-16 lg:mt-20 border-y border-surface-border py-8">
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-0 md:divide-x divide-surface-border text-center">
+        <div class="mt-10 lg:mt-12 border-y border-surface-border py-6">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-0 md:divide-x divide-surface-border text-center">
             <div class="px-4">
-              <p class="text-3xl font-bold text-ink tabular-nums">8</p>
-              <p class="text-xs font-medium text-ink-muted mt-2">Unit Kamar / Bangunan</p>
+              <p class="text-3xl font-medium text-ink tabular-nums tracking-[-0.02em]">8</p>
+              <p class="text-xs text-ink-muted mt-1.5">Unit kamar / bangunan</p>
             </div>
             <div class="px-4">
-              <p class="text-3xl font-bold text-ink tabular-nums">3</p>
-              <p class="text-xs font-medium text-ink-muted mt-2">Lantai Bangunan</p>
+              <p class="text-3xl font-medium text-ink tabular-nums tracking-[-0.02em]">3</p>
+              <p class="text-xs text-ink-muted mt-1.5">Lantai bangunan</p>
             </div>
             <div class="px-4">
-              <p class="text-3xl font-bold text-ink tabular-nums">146 m²</p>
-              <p class="text-xs font-medium text-ink-muted mt-2">Luas Bangunan</p>
+              <p class="text-3xl font-medium text-ink tabular-nums tracking-[-0.02em]">146 m²</p>
+              <p class="text-xs text-ink-muted mt-1.5">Luas bangunan</p>
             </div>
             <div class="px-4">
-              <p class="text-3xl font-bold text-ink tabular-nums">1,5 km</p>
-              <p class="text-xs font-medium text-ink-muted mt-2">Ke Kampus UNPAD</p>
+              <p class="text-3xl font-medium text-ink tabular-nums tracking-[-0.02em]">1,5 km</p>
+              <p class="text-xs text-ink-muted mt-1.5">Ke Kampus UNPAD</p>
             </div>
           </div>
         </div>
@@ -206,8 +204,8 @@
     </section>
 
     <!-- ================= ABOUT / CONCEPT SECTION ================= -->
-    <section id="konsep" class="py-16 lg:py-24 bg-surface">
-      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+    <section id="konsep" class="pt-6 pb-16 lg:pt-8 lg:pb-20 bg-surface">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
         <!-- Image -->
         <div class="lg:col-span-6 order-2 lg:order-1">
           <div class="rounded-[12px] overflow-hidden border border-surface-border bg-surface-subtle aspect-[4/3]">
@@ -220,29 +218,29 @@
         </div>
 
         <!-- Content -->
-        <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
-          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Tentang Proyek</p>
-          <h2 class="text-3xl lg:text-4xl font-bold text-ink leading-[1.2] tracking-[-0.015em]">
-            Dirancang untuk hunian.<br />Disiapkan untuk investasi.
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-5">
+          <p class="text-sm font-medium text-gold-ink">Tentang proyek</p>
+          <h2 class="text-3xl lg:text-[36px] font-medium text-ink leading-[1.2] tracking-[-0.02em]">
+            Dirancang untuk hunian<br />Disiapkan untuk investasi
           </h2>
           <p class="text-base text-ink-muted leading-relaxed">
             Setiap detail Studia Living dirancang untuk memaksimalkan kenyamanan mahasiswa dan kemudahan pengelolaan bagi pemilik. Bangunan kokoh dengan tata ruang efisien menjamin tingkat hunian tinggi sepanjang tahun.
           </p>
-          <ul class="space-y-4 pt-2 text-sm text-ink font-medium">
+          <ul class="space-y-3 pt-1 text-sm text-ink">
             <li class="flex items-start gap-3">
-              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0" aria-hidden="true"></span>
               <span>Skema sewa fleksibel per tahun atau per bulan</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0" aria-hidden="true"></span>
               <span>Kamar mandi dalam di setiap unit kamar</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0" aria-hidden="true"></span>
               <span>Sistem keamanan satu pintu &amp; CCTV 24 jam</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+              <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0" aria-hidden="true"></span>
               <span>Legalitas aman (SHM &amp; IMB/PBG lengkap)</span>
             </li>
           </ul>
@@ -251,49 +249,49 @@
     </section>
 
     <!-- ================= FACILITIES SECTION ================= -->
-    <section id="fasilitas" class="py-16 lg:py-24 bg-surface-subtle">
+    <section id="fasilitas" class="py-16 lg:py-20 bg-surface-subtle">
       <div class="max-w-7xl mx-auto px-6">
-        <div class="max-w-2xl mb-12 space-y-4">
-          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Fasilitas</p>
-          <h2 class="text-3xl lg:text-4xl font-bold text-ink tracking-[-0.015em]">Kenyamanan yang terencana.</h2>
+        <div class="max-w-2xl mb-10 space-y-3">
+          <p class="text-sm font-medium text-gold-ink">Fasilitas</p>
+          <h2 class="text-3xl lg:text-[36px] font-medium text-ink tracking-[-0.02em]">Kenyamanan yang terencana</h2>
           <p class="text-base text-ink-muted leading-relaxed">
             Fasilitas lengkap yang menunjang aktivitas belajar dan istirahat penghuni setiap hari.
           </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          <article class="bg-surface p-8 rounded-[12px] border border-surface-border">
-            <h3 class="font-semibold text-base text-ink mb-3">Desain Modern</h3>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article class="bg-surface p-6 rounded-[12px] border border-surface-border">
+            <h3 class="font-medium text-base text-ink mb-2">Desain modern</h3>
             <p class="text-sm text-ink-muted leading-relaxed">Fasad bergaya Skandinavia modern dengan sirkulasi udara dan pencahayaan alami maksimal.</p>
           </article>
-          <article class="bg-surface p-8 rounded-[12px] border border-surface-border">
-            <h3 class="font-semibold text-base text-ink mb-3">Ruang Komunal</h3>
+          <article class="bg-surface p-6 rounded-[12px] border border-surface-border">
+            <h3 class="font-medium text-base text-ink mb-2">Ruang komunal</h3>
             <p class="text-sm text-ink-muted leading-relaxed">Area bersama yang nyaman untuk berdiskusi, mengerjakan tugas, atau bersantai.</p>
           </article>
-          <article class="bg-surface p-8 rounded-[12px] border border-surface-border">
-            <h3 class="font-semibold text-base text-ink mb-3">Parkir Motor &amp; Mobil</h3>
+          <article class="bg-surface p-6 rounded-[12px] border border-surface-border">
+            <h3 class="font-medium text-base text-ink mb-2">Parkir motor &amp; mobil</h3>
             <p class="text-sm text-ink-muted leading-relaxed">Area parkir pribadi yang aman dan tertata rapi untuk penghuni.</p>
           </article>
-          <article class="bg-surface p-8 rounded-[12px] border border-surface-border">
-            <h3 class="font-semibold text-base text-ink mb-3">Akses Jalan Lebar</h3>
+          <article class="bg-surface p-6 rounded-[12px] border border-surface-border">
+            <h3 class="font-medium text-base text-ink mb-2">Akses jalan lebar</h3>
             <p class="text-sm text-ink-muted leading-relaxed">Lokasi berada di lingkungan tenang dengan akses jalan yang mudah dilalui kendaraan.</p>
           </article>
         </div>
 
-        <div class="mt-8 bg-surface rounded-[12px] px-6 py-4 border border-surface-border flex items-center justify-between hover:border-gold transition-colors duration-200 cursor-pointer">
-          <span class="text-sm font-semibold text-ink">Spesifikasi Teknis Bangunan</span>
-          <span class="text-gold text-base" aria-hidden="true">&rarr;</span>
+        <div class="mt-6 bg-surface rounded-[12px] px-6 py-4 border border-surface-border flex items-center justify-between hover:border-gold transition-colors duration-200 cursor-pointer">
+          <span class="text-sm font-medium text-ink">Spesifikasi teknis bangunan</span>
+          <span class="text-gold-ink text-base" aria-hidden="true">&rarr;</span>
         </div>
       </div>
     </section>
 
     <!-- ================= FLOOR PLAN / DENAH SECTION ================= -->
-    <section id="denah" class="py-16 lg:py-24 bg-surface">
+    <section id="denah" class="py-16 lg:py-20 bg-surface">
       <div class="max-w-7xl mx-auto px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
-          <div class="space-y-4">
-            <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Tata Ruang</p>
-            <h2 class="text-3xl lg:text-4xl font-bold text-ink tracking-[-0.015em]">Kenali setiap ruang.</h2>
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div class="space-y-3">
+            <p class="text-sm font-medium text-gold-ink">Tata ruang</p>
+            <h2 class="text-3xl lg:text-[36px] font-medium text-ink tracking-[-0.02em]">Kenali setiap ruang</h2>
           </div>
           <p class="text-sm text-ink-muted max-w-sm leading-relaxed">
             Pembagian ruang yang fungsional di setiap lantai untuk efisiensi biaya dan kenyamanan penghuni.
@@ -301,7 +299,7 @@
         </div>
 
         <!-- Tabs -->
-        <div class="inline-flex p-1 rounded-[8px] bg-surface-subtle border border-surface-border mb-8" role="tablist" aria-label="Pilih tampilan tata ruang">
+        <div class="inline-flex p-1 rounded-[8px] bg-surface-subtle border border-surface-border mb-6" role="tablist" aria-label="Pilih tampilan tata ruang">
           <button
             type="button"
             role="tab"
@@ -309,7 +307,7 @@
             aria-controls="content-denah-bangunan"
             onclick="switchTab('denah-bangunan')"
             id="tab-denah"
-            class="px-6 py-2.5 text-sm font-semibold rounded-[6px] bg-ink text-white transition-colors duration-200"
+            class="px-5 py-2 text-sm font-medium rounded-[6px] bg-ink text-white transition-colors duration-200"
           >
             Siteplan
           </button>
@@ -320,47 +318,47 @@
             aria-controls="content-denah-kamar"
             onclick="switchTab('denah-kamar')"
             id="tab-kamar"
-            class="px-6 py-2.5 text-sm font-semibold rounded-[6px] text-ink-muted hover:text-ink transition-colors duration-200"
+            class="px-5 py-2 text-sm font-medium rounded-[6px] text-ink-muted hover:text-ink transition-colors duration-200"
           >
-            Denah Kamar
+            Denah kamar
           </button>
         </div>
 
         <!-- Floorplan Display Box -->
-        <div id="content-denah-bangunan" role="tabpanel" class="border border-surface-border rounded-[12px] p-4 sm:p-8 bg-surface-subtle flex items-center justify-center min-h-[320px]">
+        <div id="content-denah-bangunan" role="tabpanel" class="border border-surface-border rounded-[12px] p-4 sm:p-6 bg-surface-subtle flex items-center justify-center min-h-[320px]">
           <img
             src="Siteplan Studia Living.jpg"
             alt="Siteplan Studia Living"
-            class="w-full max-h-[560px] rounded-[8px] object-contain"
+            class="w-full max-h-[540px] rounded-[8px] object-contain"
           />
         </div>
 
-        <div id="content-denah-kamar" role="tabpanel" class="hidden border border-surface-border rounded-[12px] p-4 sm:p-8 bg-surface-subtle flex items-center justify-center min-h-[320px]">
+        <div id="content-denah-kamar" role="tabpanel" class="hidden border border-surface-border rounded-[12px] p-4 sm:p-6 bg-surface-subtle flex items-center justify-center min-h-[320px]">
           <img
             src="Denah Kamar Studia Living.jpg"
             alt="Denah Kamar Studia Living"
-            class="w-full max-h-[560px] rounded-[8px] object-contain"
+            class="w-full max-h-[540px] rounded-[8px] object-contain"
           />
         </div>
 
         <!-- Gallery 3 Columns -->
-        <div class="grid md:grid-cols-3 gap-6 mt-8">
+        <div class="grid md:grid-cols-3 gap-5 mt-6">
           <figure class="rounded-[12px] overflow-hidden relative aspect-[16/10] bg-surface-subtle border border-surface-border">
             <img src="FINAL Desain 3D Kost Caringin (3).jpg" class="w-full h-full object-cover" alt="Tampak Depan" />
-            <figcaption class="absolute bottom-4 left-4 bg-surface/95 backdrop-blur-sm px-3 py-1.5 rounded-[6px] text-xs font-semibold text-ink border border-surface-border/60">
-              Tampak Depan
+            <figcaption class="absolute bottom-3 left-3 bg-surface/95 backdrop-blur-sm px-3 py-1 rounded-[6px] text-xs font-medium text-ink border border-surface-border">
+              Tampak depan
             </figcaption>
           </figure>
           <figure class="rounded-[12px] overflow-hidden relative aspect-[16/10] bg-surface-subtle border border-surface-border">
             <img src="FINAL Desain 3D Kost Caringin (4).jpg" class="w-full h-full object-cover" alt="Tampak Perspektif" />
-            <figcaption class="absolute bottom-4 left-4 bg-surface/95 backdrop-blur-sm px-3 py-1.5 rounded-[6px] text-xs font-semibold text-ink border border-surface-border/60">
-              Tampak Perspektif
+            <figcaption class="absolute bottom-3 left-3 bg-surface/95 backdrop-blur-sm px-3 py-1 rounded-[6px] text-xs font-medium text-ink border border-surface-border">
+              Tampak perspektif
             </figcaption>
           </figure>
           <figure class="rounded-[12px] overflow-hidden relative aspect-[16/10] bg-surface-subtle border border-surface-border">
             <img src="FINAL Desain 3D Kost Caringin (5).jpg" class="w-full h-full object-cover" alt="Tampak Atas" />
-            <figcaption class="absolute bottom-4 left-4 bg-surface/95 backdrop-blur-sm px-3 py-1.5 rounded-[6px] text-xs font-semibold text-ink border border-surface-border/60">
-              Tampak Atas
+            <figcaption class="absolute bottom-3 left-3 bg-surface/95 backdrop-blur-sm px-3 py-1 rounded-[6px] text-xs font-medium text-ink border border-surface-border">
+              Tampak atas
             </figcaption>
           </figure>
         </div>
@@ -368,26 +366,26 @@
     </section>
 
     <!-- ================= LOCATION SECTION ================= -->
-    <section id="lokasi" class="py-16 lg:py-24 bg-surface-subtle">
-      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-        <div class="lg:col-span-5 space-y-6">
-          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Lokasi Strategis</p>
-          <h2 class="text-3xl lg:text-4xl font-bold text-ink leading-[1.2] tracking-[-0.015em]">
-            Lebih dekat dengan Kampus UNPAD.
+    <section id="lokasi" class="py-16 lg:py-20 bg-surface-subtle">
+      <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-5 space-y-5">
+          <p class="text-sm font-medium text-gold-ink">Lokasi strategis</p>
+          <h2 class="text-3xl lg:text-[36px] font-medium text-ink leading-[1.2] tracking-[-0.02em]">
+            Lebih dekat dengan Kampus UNPAD
           </h2>
           <p class="text-base text-ink-muted leading-relaxed">
-            Berada di pusat kawasan pendidikan Jatinangor yang dikelilingi oleh ribuan mahasiswa setiap tahunnya.
+            Berada di pusat kawasan pendidikan Jatinangor yang dikelilingi ribuan mahasiswa setiap tahunnya.
           </p>
 
-          <div class="flex items-center gap-12 pt-2">
+          <div class="flex items-center gap-10 pt-1">
             <div>
-              <p class="text-3xl font-bold text-gold tabular-nums">5 menit</p>
-              <p class="text-xs font-medium text-ink-muted mt-1">Waktu tempuh</p>
+              <p class="text-3xl font-medium text-gold-ink tabular-nums tracking-[-0.02em]">5 menit</p>
+              <p class="text-xs text-ink-muted mt-1">Waktu tempuh</p>
             </div>
             <div class="w-px h-10 bg-surface-border" aria-hidden="true"></div>
             <div>
-              <p class="text-3xl font-bold text-ink tabular-nums">1,5 km</p>
-              <p class="text-xs font-medium text-ink-muted mt-1">Jarak ke gerbang utama</p>
+              <p class="text-3xl font-medium text-ink tabular-nums tracking-[-0.02em]">1,5 km</p>
+              <p class="text-xs text-ink-muted mt-1">Jarak ke gerbang utama</p>
             </div>
           </div>
 
@@ -396,7 +394,7 @@
               href="https://maps.google.com/?q=Universitas+Padjadjaran+Jatinangor"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center border border-ink text-ink text-sm font-semibold px-6 py-3 rounded-[8px] hover:bg-ink hover:text-white transition-colors duration-200"
+              class="inline-flex items-center justify-center border border-ink text-ink text-sm font-medium px-6 py-3 rounded-[8px] hover:bg-ink hover:text-white transition-colors duration-200"
             >
               Buka di Google Maps
             </a>
@@ -420,62 +418,62 @@
     </section>
 
     <!-- ================= INVESTMENT SIMULATION SECTION ================= -->
-    <section id="investasi" class="py-16 lg:py-24 bg-surface">
+    <section id="investasi" class="py-16 lg:py-20 bg-surface">
       <div class="max-w-7xl mx-auto px-6">
-        <div class="max-w-2xl mb-12 space-y-4">
-          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Simulasi Investasi</p>
-          <h2 class="text-3xl lg:text-4xl font-bold text-ink tracking-[-0.015em]">Potensi dari aset produktif.</h2>
+        <div class="max-w-2xl mb-10 space-y-3">
+          <p class="text-sm font-medium text-gold-ink">Simulasi investasi</p>
+          <h2 class="text-3xl lg:text-[36px] font-medium text-ink tracking-[-0.02em]">Potensi dari aset produktif</h2>
           <p class="text-base text-ink-muted leading-relaxed">
             Estimasi proyeksi pendapatan sewa tahunan dengan asumsi tingkat hunian optimal.
           </p>
         </div>
 
-        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
           <!-- Dark Highlight Card -->
-          <div class="lg:col-span-5 bg-ink text-white rounded-[12px] p-8 lg:p-10 flex flex-col justify-center gap-8">
+          <div class="lg:col-span-5 bg-ink text-white rounded-[12px] p-8 flex flex-col justify-center gap-7">
             <div>
-              <p class="text-xs font-semibold text-white/60 uppercase tracking-[0.12em]">Estimasi pendapatan sewa per tahun</p>
-              <p class="text-4xl lg:text-5xl font-bold text-gold mt-2 tabular-nums">
-                Rp208 <span class="text-2xl font-semibold">juta</span>
+              <p class="text-xs font-medium text-white/60">Estimasi pendapatan sewa per tahun</p>
+              <p class="text-4xl lg:text-[44px] font-medium text-gold mt-2 tabular-nums tracking-[-0.02em]">
+                Rp208 <span class="text-2xl font-normal">juta</span>
               </p>
               <p class="text-sm text-white/70 mt-2 tabular-nums">Setara ±Rp17,3 juta per bulan</p>
             </div>
 
-            <div class="w-full h-px bg-white/15" aria-hidden="true"></div>
+            <div class="w-full h-px bg-white/12" aria-hidden="true"></div>
 
             <div>
-              <p class="text-xs font-semibold text-white/60 uppercase tracking-[0.12em]">Proyeksi Imbal Hasil (Yield)</p>
-              <p class="text-4xl font-bold text-white mt-2 tabular-nums">7,17%</p>
+              <p class="text-xs font-medium text-white/60">Proyeksi imbal hasil (yield)</p>
+              <p class="text-4xl font-medium text-white mt-2 tabular-nums tracking-[-0.02em]">7,17%</p>
               <p class="text-sm text-white/70 mt-2">Asumsi tingkat hunian optimal 8 kamar</p>
             </div>
           </div>
 
           <!-- Detail Numbers Card -->
-          <div class="lg:col-span-7 bg-surface border border-surface-border rounded-[12px] p-8 lg:p-10 flex flex-col justify-center">
-            <h3 class="text-base font-semibold text-ink mb-6">Rincian Asumsi Perhitungan</h3>
+          <div class="lg:col-span-7 bg-surface border border-surface-border rounded-[12px] p-8 flex flex-col justify-center">
+            <h3 class="text-base font-medium text-ink mb-4">Rincian asumsi perhitungan</h3>
             <dl class="divide-y divide-surface-border text-sm">
-              <div class="flex items-center justify-between gap-4 py-4">
-                <dt class="text-ink-muted">Harga Unit</dt>
-                <dd class="font-semibold text-ink tabular-nums">Rp2.900.000.000</dd>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <dt class="text-ink-muted">Harga unit</dt>
+                <dd class="font-medium text-ink tabular-nums">Rp2.900.000.000</dd>
               </div>
-              <div class="flex items-center justify-between gap-4 py-4">
-                <dt class="text-ink-muted">Estimasi Sewa / Kamar / Tahun</dt>
-                <dd class="font-semibold text-ink tabular-nums">Rp26.000.000</dd>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <dt class="text-ink-muted">Estimasi sewa / kamar / tahun</dt>
+                <dd class="font-medium text-ink tabular-nums">Rp26.000.000</dd>
               </div>
-              <div class="flex items-center justify-between gap-4 py-4">
-                <dt class="text-ink-muted">Jumlah Kamar</dt>
-                <dd class="font-semibold text-ink tabular-nums">8 Unit</dd>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <dt class="text-ink-muted">Jumlah kamar</dt>
+                <dd class="font-medium text-ink tabular-nums">8 unit</dd>
               </div>
-              <div class="flex items-center justify-between gap-4 py-4">
-                <dt class="text-ink-muted">Total Pendapatan Kotor / Tahun</dt>
-                <dd class="font-semibold text-ink tabular-nums">Rp208.000.000</dd>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <dt class="text-ink-muted">Total pendapatan kotor / tahun</dt>
+                <dd class="font-medium text-ink tabular-nums">Rp208.000.000</dd>
               </div>
-              <div class="flex items-center justify-between gap-4 py-4">
-                <dt class="text-ink-muted">Skema Pengelolaan</dt>
-                <dd class="font-semibold text-ink">Mandiri / Auto-Pilot</dd>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <dt class="text-ink-muted">Skema pengelolaan</dt>
+                <dd class="font-medium text-ink">Mandiri / Auto-pilot</dd>
               </div>
             </dl>
-            <p class="text-xs text-ink-light mt-6 leading-relaxed">
+            <p class="text-xs text-ink-light mt-5 leading-relaxed">
               *Angka di atas merupakan simulasi konservatif dan dapat berubah mengikuti kondisi pasar sewa di kawasan Jatinangor.
             </p>
           </div>
@@ -484,12 +482,12 @@
     </section>
 
     <!-- ================= UNIT AVAILABILITY TABLE ================= -->
-    <section id="unit" class="py-16 lg:py-24 bg-surface-subtle">
+    <section id="unit" class="py-16 lg:py-20 bg-surface-subtle">
       <div class="max-w-7xl mx-auto px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
-          <div class="space-y-4">
-            <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Ketersediaan</p>
-            <h2 class="text-3xl lg:text-4xl font-bold text-ink tracking-[-0.015em]">Pilih unit investasi Anda.</h2>
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div class="space-y-3">
+            <p class="text-sm font-medium text-gold-ink">Ketersediaan</p>
+            <h2 class="text-3xl lg:text-[36px] font-medium text-ink tracking-[-0.02em]">Pilih unit investasi Anda</h2>
           </div>
           <p class="text-sm text-ink-muted">Daftar harga dan ketersediaan dapat berubah sewaktu-waktu.</p>
         </div>
@@ -497,64 +495,64 @@
         <!-- Responsive Table -->
         <div class="bg-surface rounded-[12px] border border-surface-border overflow-x-auto">
           <table class="w-full text-center text-sm min-w-[680px]">
-            <thead class="bg-[#EFEFEF] text-ink text-xs uppercase font-semibold tracking-[0.08em] border-b border-surface-border">
+            <thead class="bg-[#EFEFEE] text-ink text-xs font-medium border-b border-surface-border">
               <tr>
-                <th scope="col" class="py-4 px-6">Unit</th>
-                <th scope="col" class="py-4 px-6">Luas Tanah</th>
-                <th scope="col" class="py-4 px-6">Luas Bangunan</th>
-                <th scope="col" class="py-4 px-6">Kamar</th>
-                <th scope="col" class="py-4 px-6">Harga Cash</th>
-                <th scope="col" class="py-4 px-6">Status / Keterangan</th>
+                <th scope="col" class="py-3.5 px-6">Unit</th>
+                <th scope="col" class="py-3.5 px-6">Luas tanah</th>
+                <th scope="col" class="py-3.5 px-6">Luas bangunan</th>
+                <th scope="col" class="py-3.5 px-6">Kamar</th>
+                <th scope="col" class="py-3.5 px-6">Harga cash</th>
+                <th scope="col" class="py-3.5 px-6">Status / keterangan</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-surface-border text-ink-muted tabular-nums">
               <tr class="hover:bg-surface-subtle/60 transition-colors duration-150">
-                <td class="py-4 px-6 font-semibold text-ink">A1</td>
-                <td class="py-4 px-6">61 m²</td>
-                <td class="py-4 px-6">146 m²</td>
-                <td class="py-4 px-6">8</td>
-                <td class="py-4 px-6 font-medium text-ink">Hubungi Marketing</td>
-                <td class="py-4 px-6"><span class="inline-block text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-[6px]">Tersedia</span></td>
+                <td class="py-3.5 px-6 font-medium text-ink">A1</td>
+                <td class="py-3.5 px-6">61 m²</td>
+                <td class="py-3.5 px-6">146 m²</td>
+                <td class="py-3.5 px-6">8</td>
+                <td class="py-3.5 px-6 font-medium text-ink">Hubungi marketing</td>
+                <td class="py-3.5 px-6"><span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Tersedia</span></td>
               </tr>
               <tr class="hover:bg-surface-subtle/60 transition-colors duration-150">
-                <td class="py-4 px-6 font-semibold text-ink">A2</td>
-                <td class="py-4 px-6">63 m²</td>
-                <td class="py-4 px-6">146 m²</td>
-                <td class="py-4 px-6">8</td>
-                <td class="py-4 px-6 font-medium text-ink">Hubungi Marketing</td>
-                <td class="py-4 px-6"><span class="inline-block text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-[6px]">Tersedia</span></td>
+                <td class="py-3.5 px-6 font-medium text-ink">A2</td>
+                <td class="py-3.5 px-6">63 m²</td>
+                <td class="py-3.5 px-6">146 m²</td>
+                <td class="py-3.5 px-6">8</td>
+                <td class="py-3.5 px-6 font-medium text-ink">Hubungi marketing</td>
+                <td class="py-3.5 px-6"><span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Tersedia</span></td>
               </tr>
               <tr class="hover:bg-surface-subtle/60 transition-colors duration-150">
-                <td class="py-4 px-6 font-semibold text-ink">A3</td>
-                <td class="py-4 px-6">61 m²</td>
-                <td class="py-4 px-6">146 m²</td>
-                <td class="py-4 px-6">8</td>
-                <td class="py-4 px-6 font-medium text-ink">Hubungi Marketing</td>
-                <td class="py-4 px-6"><span class="inline-block text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-[6px]">Tersedia</span></td>
+                <td class="py-3.5 px-6 font-medium text-ink">A3</td>
+                <td class="py-3.5 px-6">61 m²</td>
+                <td class="py-3.5 px-6">146 m²</td>
+                <td class="py-3.5 px-6">8</td>
+                <td class="py-3.5 px-6 font-medium text-ink">Hubungi marketing</td>
+                <td class="py-3.5 px-6"><span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Tersedia</span></td>
               </tr>
               <tr class="hover:bg-surface-subtle/60 transition-colors duration-150">
-                <td class="py-4 px-6 font-semibold text-ink">A4</td>
-                <td class="py-4 px-6">65 m²</td>
-                <td class="py-4 px-6">146 m²</td>
-                <td class="py-4 px-6">8</td>
-                <td class="py-4 px-6 font-medium text-ink">Hubungi Marketing</td>
-                <td class="py-4 px-6"><span class="inline-block text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-[6px]">Tersedia</span></td>
+                <td class="py-3.5 px-6 font-medium text-ink">A4</td>
+                <td class="py-3.5 px-6">65 m²</td>
+                <td class="py-3.5 px-6">146 m²</td>
+                <td class="py-3.5 px-6">8</td>
+                <td class="py-3.5 px-6 font-medium text-ink">Hubungi marketing</td>
+                <td class="py-3.5 px-6"><span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Tersedia</span></td>
               </tr>
               <tr class="hover:bg-surface-subtle/60 transition-colors duration-150">
-                <td class="py-4 px-6 font-semibold text-ink">A5</td>
-                <td class="py-4 px-6">68 m²</td>
-                <td class="py-4 px-6">146 m²</td>
-                <td class="py-4 px-6">8</td>
-                <td class="py-4 px-6 font-medium text-ink">Hubungi Marketing</td>
-                <td class="py-4 px-6"><span class="inline-block text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-[6px]">Tersedia</span></td>
+                <td class="py-3.5 px-6 font-medium text-ink">A5</td>
+                <td class="py-3.5 px-6">68 m²</td>
+                <td class="py-3.5 px-6">146 m²</td>
+                <td class="py-3.5 px-6">8</td>
+                <td class="py-3.5 px-6 font-medium text-ink">Hubungi marketing</td>
+                <td class="py-3.5 px-6"><span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Tersedia</span></td>
               </tr>
               <tr class="hover:bg-surface-subtle/60 transition-colors duration-150">
-                <td class="py-4 px-6 font-semibold text-ink">A6</td>
-                <td class="py-4 px-6">86 m²</td>
-                <td class="py-4 px-6">146 m²</td>
-                <td class="py-4 px-6">8</td>
-                <td class="py-4 px-6 font-medium text-ink">Hubungi Marketing</td>
-                <td class="py-4 px-6"><span class="inline-block text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/60 px-3 py-1 rounded-[6px]">Tersedia</span></td>
+                <td class="py-3.5 px-6 font-medium text-ink">A6</td>
+                <td class="py-3.5 px-6">86 m²</td>
+                <td class="py-3.5 px-6">146 m²</td>
+                <td class="py-3.5 px-6">8</td>
+                <td class="py-3.5 px-6 font-medium text-ink">Hubungi marketing</td>
+                <td class="py-3.5 px-6"><span class="inline-flex items-center gap-1.5 text-xs font-medium text-emerald-700"><span class="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>Tersedia</span></td>
               </tr>
             </tbody>
           </table>
@@ -563,23 +561,23 @@
     </section>
 
     <!-- ================= FINAL CTA SECTION ================= -->
-    <section class="bg-ink text-white py-16 lg:py-24">
-      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-10">
-        <div class="max-w-xl space-y-4 text-center md:text-left">
-          <p class="text-xs font-semibold tracking-[0.16em] uppercase text-gold">Konsultasi &amp; Survei Lokasi</p>
-          <h2 class="text-3xl lg:text-4xl font-bold leading-[1.2] tracking-[-0.015em]">
-            Mulai langkah investasi Anda bersama Studia Living.
+    <section class="bg-ink text-white py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+        <div class="max-w-xl space-y-3 text-center md:text-left">
+          <p class="text-sm font-medium text-gold">Konsultasi &amp; survei lokasi</p>
+          <h2 class="text-3xl lg:text-[36px] font-medium leading-[1.2] tracking-[-0.02em]">
+            Mulai langkah investasi Anda bersama Studia Living
           </h2>
           <p class="text-base text-white/70 leading-relaxed">
             Dapatkan brosur lengkap, rincian skema pembayaran, dan jadwalkan survei lokasi langsung bersama tim kami.
           </p>
         </div>
-        <div class="flex flex-col items-center gap-4 shrink-0">
+        <div class="flex flex-col items-center gap-3 shrink-0">
           <a
             href="https://wa.me/62853040278?text=Halo%20Studia%20Living,%20saya%20tertarik%20dengan%20informasi%20unitnya."
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-white font-semibold text-sm px-8 py-4 rounded-[8px] transition-colors duration-200 whitespace-nowrap"
+            class="inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-ink font-medium text-sm px-8 py-3.5 rounded-[8px] transition-colors duration-200 whitespace-nowrap"
           >
             Hubungi via WhatsApp
           </a>
